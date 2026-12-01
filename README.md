@@ -12,7 +12,7 @@ Currently focused on full-stack development, database architecture, and expandin
 
 ### Frontend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ejs" alt="HTML, CSS, JavaScript, React, EJS" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,ejs" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Bootstrap, EJS" />
 </p>
 
 ### Backend Development
