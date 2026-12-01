@@ -39,19 +39,33 @@ Currently focused on full-stack development, database architecture, and expandin
 
 ## Featured Projects
 
-### Ayn by Hadiyaz
-
-Full-stack fashion e-commerce application.
-
-- Built with Node.js, Express, PostgreSQL, EJS, and Cloudinary.
-- Product management, inventory, authentication, and order management.
-
-### Reez Time
-
-Luxury watch e-commerce application.
-
-- Built using React, Node.js, and PostgreSQL.
-
+<table>
+  <tr>
+    <td width="300">
+      <img src="https://your-image-url.com/ayn-preview.png" alt="Ayn by Hadiyaz Preview" width="100%" />
+    </td>
+    <td>
+      <h3>Ayn by Hadiyaz</h3>
+      <p>Full-stack fashion e-commerce application.</p>
+      <ul>
+        <li>Built with Node.js, Express, PostgreSQL, EJS, and Cloudinary.</li>
+        <li>Product management, inventory, authentication, and order management.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="300">
+      <img src="https://your-image-url.com/reez-preview.png" alt="Reez Time Preview" width="100%" />
+    </td>
+    <td>
+      <h3>Reez Time</h3>
+      <p>Luxury watch e-commerce application.</p>
+      <ul>
+        <li>Built using React, Node.js, and PostgreSQL.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 ---
 
 ## Currently Working On
