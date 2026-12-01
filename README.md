@@ -42,7 +42,7 @@ Currently focused on full-stack development, database architecture, and expandin
 <table>
   <tr>
     <td width="300">
-      <img src="https://your-image-url.com/ayn-preview.png" alt="Ayn by Hadiyaz Preview" width="100%" />
+      <img src="https://res.cloudinary.com/dpu4kario/image/upload/v1796129423/WhatsApp_Image_2026-06-03_at_3.48.25_PM_fzug8u_mzswfp.jxl" alt="Ayn by Hadiyaz Preview" width="100%" />
     </td>
     <td>
       <h3>Ayn by Hadiyaz</h3>
@@ -55,7 +55,7 @@ Currently focused on full-stack development, database architecture, and expandin
   </tr>
   <tr>
     <td width="300">
-      <img src="https://your-image-url.com/reez-preview.png" alt="Reez Time Preview" width="100%" />
+      <img src="https://res.cloudinary.com/dpu4kario/image/upload/v1796133583/Screenshot_2026-12-01_180011_epixm3.png" alt="Reez Time Preview" width="100%" />
     </td>
     <td>
       <h3>Reez Time</h3>
