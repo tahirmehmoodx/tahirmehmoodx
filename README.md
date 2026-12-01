@@ -77,15 +77,7 @@ Luxury watch e-commerce application.
 
 ## Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/tahirmehmoodx](https://github.com/tahirmehmoodx)">
-&#x20;   GitHub
-&#x20; \</a>
-&#x20; \&nbsp; | \&nbsp;
-&#x20; \<a href="[https://www.linkedin.com/in/tahirmehmood00/](https://www.linkedin.com/in/tahirmehmood00/)">
-&#x20;   LinkedIn
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://github.com/tahirmehmoodx](https://github.com/tahirmehmoodx)">     GitHub   \</a>   \&nbsp; | \&nbsp;   \<a href="[https://www.linkedin.com/in/tahirmehmood00/](https://www.linkedin.com/in/tahirmehmood00/)">     LinkedIn   \</a> \</p>
 
 ---
 
