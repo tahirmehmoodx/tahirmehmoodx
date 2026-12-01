@@ -62,4 +62,4 @@ Currently focused on full-stack development, database architecture, and expandin
 
 ---
 
-*Building, learning, and improving — one project at a time.*
+*Building, learning, and improving .*
