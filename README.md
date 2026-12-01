@@ -93,7 +93,7 @@ Currently focused on full-stack development, database architecture, and expandin
 ### Portfolio
 
 <p align="left">
-  <a href="https://your-portfolio-url.com">
+  <a href="https://tahir-portfolio-one.vercel.app">
     <img src="https://img.icons8.com/ios-filled/50/808080/domain.png" height="40" alt="Portfolio" />
   </a>
 </p>
