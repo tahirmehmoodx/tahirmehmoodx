@@ -8,45 +8,36 @@ Currently focused on full-stack development, database architecture, and expandin
 
 ---
 
+
+
+
+
 ## Tech Stack
 
 ### Frontend Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
-\</p>
-
-HTML · CSS · JavaScript · React.js · EJS
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ejs" />
+</p>
 
 ### Backend Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
-
-Node.js · Express.js · REST APIs
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
 ### Databases
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb](https://skillicons.dev/icons?i=postgres,mongodb)" />
-\</p>
-
-PostgreSQL · MongoDB
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
+</p>
 
 ### DevOps & Tools
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,bash,docker](https://skillicons.dev/icons?i=git,github,linux,bash,docker)" />
-\</p>
-
-Git · GitHub · Linux · Bash · Docker · Nginx · PM2 · Cloud Deployment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,bash,docker,nginx" />
+</p>
 
 ### AI & Machine Learning
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,numpy,pandas,sklearn](https://skillicons.dev/icons?i=python,numpy,pandas,sklearn)" />
-\</p>
-
-Python · NumPy · Pandas · Matplotlib · Scikit-learn
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sklearn" />
+</p>
 
 ---
 
@@ -77,8 +68,19 @@ Luxury watch e-commerce application.
 
 ## Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/tahirmehmoodx](https://github.com/tahirmehmoodx)">     GitHub   \</a>   \&nbsp; | \&nbsp;   \<a href="[https://www.linkedin.com/in/tahirmehmood00/](https://www.linkedin.com/in/tahirmehmood00/)">     LinkedIn   \</a> \</p>
+### Professional Profiles
 
----
+\<p align="left">   \<a href="[https://github.com/tahirmehmoodx](https://github.com/tahirmehmoodx)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.linkedin.com/in/tahirmehmood00/](https://www.linkedin.com/in/tahirmehmood00/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" />   \</a> \</p>
 
-*Building, learning, and improving — one project at a time.*
+### Portfolio
+
+\<p align="left">
+&#x20; \<a href="[https://your-portfolio-url.com](https://your-portfolio-url.com)">
+&#x20;   \<img src="[https://img.icons8.com/ios-filled/50/808080/domain.png](https://img.icons8.com/ios-filled/50/808080/domain.png)" height="40" alt="Portfolio" />
+&#x20; \</a>
+\</p>
+
+
+*Building, learning, and improving *
+
+
