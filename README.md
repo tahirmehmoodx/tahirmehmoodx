@@ -8,35 +8,31 @@ Currently focused on full-stack development, database architecture, and expandin
 
 ---
 
-
-
-
-
 ## Tech Stack
 
 ### Frontend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ejs" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ejs" alt="HTML, CSS, JavaScript, React, EJS" />
 </p>
 
 ### Backend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />
 </p>
 
 ### Databases
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL, MongoDB" />
 </p>
 
 ### DevOps & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,bash,docker,nginx" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,bash,docker,nginx" alt="Git, GitHub, Linux, Bash, Docker, Nginx" />
 </p>
 
 ### AI & Machine Learning
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,sklearn" />
+  <img src="https://skillicons.dev/icons?i=python,sklearn" alt="Python, scikit-learn" />
 </p>
 
 ---
@@ -70,17 +66,22 @@ Luxury watch e-commerce application.
 
 ### Professional Profiles
 
-\<p align="left">   \<a href="[https://github.com/tahirmehmoodx](https://github.com/tahirmehmoodx)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.linkedin.com/in/tahirmehmood00/](https://www.linkedin.com/in/tahirmehmood00/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/tahirmehmoodx">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+    
+  <a href="https://www.linkedin.com/in/tahirmehmood00/">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+</p>
 
 ### Portfolio
 
-\<p align="left">
-&#x20; \<a href="[https://your-portfolio-url.com](https://your-portfolio-url.com)">
-&#x20;   \<img src="[https://img.icons8.com/ios-filled/50/808080/domain.png](https://img.icons8.com/ios-filled/50/808080/domain.png)" height="40" alt="Portfolio" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://your-portfolio-url.com">
+    <img src="https://img.icons8.com/ios-filled/50/808080/domain.png" height="40" alt="Portfolio" />
+  </a>
+</p>
 
-
-*Building, learning, and improving *
-
-
+*Building, learning, and improving*
